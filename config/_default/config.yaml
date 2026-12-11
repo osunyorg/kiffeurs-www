@@ -1,4 +1,6 @@
-theme: osuny
+theme: 
+  - osuny
+  - osuny-plugin-hero-with-wide-image
 _merge: deep
 params:
   summary:
