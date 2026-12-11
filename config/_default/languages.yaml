@@ -9,6 +9,18 @@ fr:
   buildFuture: true
   params:
     contact_details:
+      emails:
+        email:
+          label: >-
+            contact@kiff.scop.bzh
+          value: >-
+            mailto:contact@kiff.scop.bzh
+      social_networks:
+        instagram:
+          label: >-
+            cafedivergences
+          value: >-
+            https://instagram.com/cafedivergences
 
   taxonomies:
     administrator: administrators
