@@ -1,0 +1,36 @@
+$plugin-hero-large-image-full: true
+
+.hero
+    &--image-landscape
+        .container
+            .content
+                padding-top: 0
+                display: flex
+                flex-direction: column-reverse
+                .hero-text
+                    margin-top: $spacing-3
+                @include media-breakpoint-up(desktop)
+                    .hero-text
+                        position: relative
+                        width: 100%
+                        padding-bottom: 0
+                        .hero-actions
+                            top: 0
+                            right: 0
+                            position: absolute
+                            margin-top: 0
+                            .dropdown-share
+                                position: relative
+                    figure
+                        @if $plugin-hero-large-image-full
+                            margin-left: var(--grid-gutter-negative)
+                            margin-right: var(--grid-gutter-negative)
+                            width: stretch
+                            img
+                                width: 100%
+                        @else
+                            width: 100%
+                        img
+                            object-fit: cover
+                            object-position: top
+                            aspect-ratio: 21/9
