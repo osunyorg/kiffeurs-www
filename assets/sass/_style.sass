@@ -1,3 +1,93 @@
 .page__home
     header#document-header
         display: none !important
+    @include media-breakpoint-up(desktop)
+        .hero
+            .hero-text
+
+
+        .block
+            .top
+                text-align: center
+                .block-title
+                    @include h2
+            &.block-chapter
+                .chapter
+                    justify-content: center
+                    .text
+                        width: columns(10)
+                    .rich-text
+                        width: columns(8)
+                        margin: auto
+            &.block-gallery
+                .top
+                    display: block
+                    .block-title
+                        width: columns(10)
+                        margin: auto
+            &.block-call_to_action
+                .call_to_action
+                    > div
+                        display: block !important
+                        .top
+                            width: columns(10)
+                            margin: auto
+                        .description
+                            text-align: left
+                            margin-left: auto
+                            margin-right: auto
+                            margin-top: var(--grid-gutter)
+                            p
+                                @include body-text
+                        .actions
+                            padding-top: var(--grid-gutter)
+                            align-items: center !important
+            &.block-image
+                .top
+                    width: columns(10)
+                    margin-left: auto
+                    margin-right: auto
+                &.image-portrait
+                    figure 
+                        display: block
+                        > [role="button"]
+                            margin-right: auto
+                            margin-left: auto
+                            picture
+                                margin-right: 0
+            &.block-features
+                .features
+                    @include grid(4)
+                    .feature
+                        padding: $spacing-2
+                        display: block
+                        .name
+                            @include h4
+                        &:nth-child(1n + 1)
+                            background: $color-yellow
+                        &:nth-child(1n + 2)
+                            background: $color-pink
+                        &:nth-child(1n + 3)
+                            background: $color-green
+                        &:nth-child(1n + 4)
+                            background: $color-blue
+                        .feature-content
+                            display: flex
+                            flex-direction: column
+                            justify-content: space-between
+                            height: 100%
+                            gap: $spacing-3
+
+            &.block-title
+                > *
+                    @include h1
+            &.block-definitions
+                details
+                    summary
+                        @include h3
+                        padding-bottom: $spacing-3
+                    .definition-content
+                        padding-left: 0 !important
+                        margin-left: 0 !important
+                        width: columns(7)
+                
