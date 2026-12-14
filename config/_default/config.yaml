@@ -13,3 +13,7 @@ params:
   home:
     head:
       title: site
+  page:
+    single:
+      meta:
+        position: hero

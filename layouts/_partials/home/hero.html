@@ -1,0 +1,11 @@
+{{ $title := partial "header/helpers/GetTitle" . }}
+
+{{ partial "header/hero.html" (dict
+  "title" .Title
+  "image" .Params.image
+  "breadcrumb" false
+  "meta" ( partial "home/hero-custom-text.html" . )
+  "button" false
+  "sizes" site.Params.image_sizes.sections.home.hero
+  "context" .
+) }}

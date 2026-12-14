@@ -1,11 +1,37 @@
 .page__home
     header#document-header
         display: none !important
+    .hero
+        .hero-text
+            hgroup
+                p
+                    display: none !important
+        .hero-actions
+            --btn-color: var(--color-accent)
+            --btn-background: white
+            --btn-border: 1px solid white
     @include media-breakpoint-up(desktop)
         .hero
+            padding-bottom: $spacing-2
             .hero-text
-
-
+                display: flex
+                h1
+                    width: columns(8)
+                    flex: 1
+                .hero-custom-summary
+                    width: columns(4)
+                    .lead
+                        @include body-text
+            figure figcaption
+                color: currentColor
+                bottom: 0
+                z-index: 2
+                &::before
+                    padding-right: $spacing-1
+                    background: none
+                .credit
+                    background: none
+                    display: block
         .block
             .top
                 text-align: center
@@ -81,6 +107,7 @@
             &.block-title
                 > *
                     @include h1
+
             &.block-definitions
                 details
                     summary

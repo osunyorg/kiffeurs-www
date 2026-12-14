@@ -1,0 +1,8 @@
+{{ $position := partial "commons/summary/helpers/GetPosition" . }}
+
+<div class="hero-custom-summary">
+  {{ with .Params.summary | safeHTML }}
+    <div class="lead" role="heading" aria-level="2">{{ . }}</div>
+  {{ end }}
+  {{ partial "header/hero/content/actions.html" ( dict "context" . ) }}
+</div>
