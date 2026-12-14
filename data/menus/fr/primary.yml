@@ -8,4 +8,5 @@ items:
   new_tab: true
   children: []
   descendants_targets: []
+  html_class: menu-class-button menu-class-button-accent menu-class-button-small
 
