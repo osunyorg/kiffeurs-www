@@ -1,6 +1,4 @@
 .page__home
-    header#document-header
-        display: none !important
     .hero
         .hero-text
             hgroup
@@ -77,7 +75,7 @@
                     margin-left: auto
                     margin-right: auto
                 &.image-portrait
-                    figure 
+                    figure
                         display: block
                         > [role="button"]
                             margin-right: auto
@@ -124,3 +122,32 @@
 .block.block-class-blend-mode-darken
     img
         mix-blend-mode: darken
+
+
+header#document-header
+    html:not(.has-menu-sticky) &
+        transform: translateY(-100%)
+    .logo
+        .logo-text
+            @include h4
+            color: white
+            display: block
+            margin-top: $spacing-1
+    .menu-class-button
+        @include button-small
+        --btn-color: var(--color-accent)
+        --btn-background: white
+        --btn-border: 1px solid white
+        &::after
+            a
+                display: none
+    @include media-breakpoint-up(desktop)
+        .primary-menu
+            padding-top: $spacing-2
+            padding-bottom: $spacing-2
+            > .container
+                flex-wrap: nowrap
+
+@include media-breakpoint-up(desktop)
+    .hero
+        padding-top: 0 !important
