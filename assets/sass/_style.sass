@@ -48,9 +48,12 @@
             &.block-gallery
                 .top
                     display: block
-                    .block-title
+                    .block-title, .description
                         width: columns(10)
                         margin: auto
+                &.block-class-grid-2
+                    .gallery
+                        @include grid(2)
             &.block-call_to_action
                 .call_to_action
                     > div
