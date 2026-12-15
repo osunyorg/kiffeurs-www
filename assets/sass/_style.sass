@@ -145,9 +145,14 @@
                 iframe
                     max-width: 100%
 
-.block.block-class-blend-mode-darken
-    img
-        mix-blend-mode: darken
+.block
+    .block-class-blend-mode-darken
+        img
+            mix-blend-mode: darken
+    
+    @include media-breakpoint-up(md)
+        .top
+            margin-bottom: space(15)
 
 header#document-header
     html:not(.has-menu-sticky) &
