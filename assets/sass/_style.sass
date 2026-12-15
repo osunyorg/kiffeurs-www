@@ -6,8 +6,8 @@
                     display: none !important
         .hero-actions
             --btn-color: var(--color-accent)
-            --btn-background: white
-            --btn-border: 1px solid white
+            --btn-background: ${$color-white}
+            --btn-border: 1px solid ${$color-white}
     .block
         &.block-features
             .features
@@ -154,14 +154,14 @@ header#document-header
     .logo
         .logo-text
             @include h4
-            color: white
+            color: $color-white
             display: block
             margin-top: $spacing-1
     .menu-class-button
         @include button-small
         --btn-color: var(--color-accent)
-        --btn-background: white
-        --btn-border: 1px solid white
+        --btn-background: #{$color-white}
+        --btn-border: 1px solid #{$color-white}
         &::after
             a
                 display: none
