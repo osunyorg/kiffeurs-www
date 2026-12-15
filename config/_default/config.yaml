@@ -17,3 +17,8 @@ params:
     single:
       meta:
         position: hero
+  image_sizes:
+    blocks:
+      gallery:
+        grid:
+          desktop:  1840
