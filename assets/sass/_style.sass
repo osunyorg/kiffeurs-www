@@ -146,9 +146,16 @@
                     max-width: 100%
 
 .block
-    .block-class-blend-mode-darken
+    &.block-class-blend-mode-darken
         img
             mix-blend-mode: darken
+
+        figure
+            figcaption
+                p:first-of-type
+                    @include h4
+                    + p
+                        margin-top: 0
     
     @include media-breakpoint-up(md)
         .top
