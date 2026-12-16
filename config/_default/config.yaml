@@ -22,3 +22,7 @@ params:
       gallery:
         grid:
           desktop:  1840
+    sections:
+      home:
+        hero:
+          desktop:  1440
