@@ -8,6 +8,7 @@
             --btn-color: var(--color-accent)
             --btn-background: #{$color-white}
             --btn-border: 1px solid #{$color-white}
+
     .block
         &.block-features
             .features
@@ -30,6 +31,13 @@
                         justify-content: space-between
                         height: 100%
                         gap: $spacing-3
+
+        &.block-call_to_action
+            .call_to_action
+                .description
+                    > *
+                        @include body-text
+
     @include media-breakpoint-up(desktop)
         .hero
             padding-bottom: $spacing-2
@@ -88,8 +96,6 @@
                             margin-left: auto
                             margin-right: auto
                             margin-top: var(--grid-gutter)
-                            p
-                                @include body-text
                         .actions
                             padding-top: var(--grid-gutter)
                             align-items: center !important
@@ -135,6 +141,7 @@
                         padding-left: 0 !important
                         margin-left: 0 !important
                         width: columns(7)
+
     @include media-breakpoint-down(md)
         .block
             &.block-gallery
@@ -184,6 +191,7 @@ header#document-header
             padding-bottom: $spacing-2
             > .container
                 flex-wrap: nowrap
+
     @include media-breakpoint-down(desktop)
         .header-button
             display: none !important
