@@ -13,6 +13,7 @@
     .block
         &:last-child.block-call_to_action
             .block-content
+                padding-top: space(5)
                 padding-bottom: 0
         &.block-features
             .features
@@ -223,10 +224,12 @@ header#document-header
     padding-top: 0 !important
 
 footer#document-footer
+    padding-top: space(5)
+    padding-bottom: space(8)
     .container
         position: relative
         padding-bottom: 0
-        padding-top: var(--grid-gutter)
+        padding-top: space(5)
         &::before
             position: absolute
             content: ''
