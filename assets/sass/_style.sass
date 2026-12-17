@@ -11,6 +11,9 @@
             --btn-hover-border: 1px solid var(--color-background)
 
     .block
+        &:last-child.block-call_to_action
+            .block-content
+                padding-bottom: 0
         &.block-features
             .features
                 .feature
@@ -27,6 +30,7 @@
                     &:nth-child(1n + 4)
                         background: $color-blue
                     .feature-content
+                        @include meta
                         display: flex
                         flex-direction: column
                         justify-content: space-between
@@ -42,8 +46,15 @@
     @include media-breakpoint-up(desktop)
         .hero
             padding-bottom: $spacing-2
+            .container
+                max-width: unset
+                margin: 0
+                padding: 0
+                width: 100%
             .hero-text
+                @include container
                 display: flex
+                width: var(--grid-width) !important
                 h1
                     width: columns(8)
                     flex: 1
@@ -51,17 +62,21 @@
                     width: columns(4)
                     .lead
                         @include body-text
-            figure figcaption
-                color: currentColor
-                bottom: 0
-                z-index: 2
-                &::before
-                    padding-right: $spacing-1
-                    background: none
-                .credit
-                    background: none
-                    display: block
+            figure
+                margin: 0 !important 
+                figcaption
+                    color: currentColor
+                    bottom: 0
+                    z-index: 2
+                    &::before
+                        padding-right: $spacing-1
+                        background: none
+                    .credit
+                        background: none
+                        display: block
         .block
+            &:first-child
+                margin-top: var(--block-space-y) !important
             .top
                 text-align: center
                 .block-title
@@ -123,6 +138,7 @@
                         > [role="button"]
                             margin-right: auto
                             margin-left: auto
+                            max-width: columns(6)
                             picture
                                 margin-right: 0
             &.block-features
@@ -138,6 +154,7 @@
                     summary
                         @include h3
                         padding-bottom: $spacing-3
+                        padding-top: space(6)
                     .definition-content
                         padding-left: 0 !important
                         margin-left: 0 !important
@@ -200,3 +217,30 @@ header#document-header
 
 .hero
     padding-top: 0 !important
+
+footer#document-footer
+    .container
+        position: relative
+        padding-bottom: 0
+        padding-top: var(--grid-gutter)
+        &::before
+            position: absolute
+            content: ''
+            height: 1px
+            background: var(--color-background)
+            top: 0
+            right: var(--grid-gutter)
+            left: var(--grid-gutter)
+
+    @include media-breakpoint-down(desktop)
+        padding-top: 0
+
+    @include media-breakpoint-up(desktop)
+        .nav-legal,
+        .footer-social
+            display: flex
+            align-items: baseline
+            gap: space(8)
+        .footer-credit
+            margin-top: 0
+            order: 10
