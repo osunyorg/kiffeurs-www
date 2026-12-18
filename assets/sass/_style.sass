@@ -96,6 +96,9 @@
                     .block-title, .description
                         width: columns(10)
                         margin: auto
+                &--carousel
+                    .slider
+                        margin-left: calc(-1 * #{columns(2)})
                 &.block-class-grid-2
                     .gallery
                         @include grid(2)
@@ -219,6 +222,10 @@ header#document-header
         .header-button
             display: none !important
 
+header#document-header
+    @include media-breakpoint-up(desktop)
+        &.is-sticky
+            transform: none !important
 
 .hero
     padding-top: 0 !important
