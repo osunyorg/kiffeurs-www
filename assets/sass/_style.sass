@@ -79,9 +79,9 @@
             &:first-child
                 margin-top: var(--block-space-y) !important
             .top
-                text-align: center
                 .block-title
                     @include h2
+                    text-align: center
 
             &.block-chapter
                 .chapter
@@ -165,6 +165,10 @@
             &.block-features
                 .features
                     @include grid(4)
+
+                + .block-chapter
+                    .text
+                        text-align: center
 
             &.block-title
                 > *
