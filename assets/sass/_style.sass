@@ -257,8 +257,18 @@ header#document-header
                 flex-wrap: nowrap
 
     @include media-breakpoint-down(desktop)
+        .logo-text,
         .header-button
             display: none !important
+
+        .menu
+            display: block
+            margin-top: 0
+            a
+                padding: 0
+            ul
+                display: flex
+                justify-content: center
 
 header#document-header
     @include media-breakpoint-up(desktop)
