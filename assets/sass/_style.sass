@@ -10,6 +10,9 @@
             --btn-border: 1px solid #{$color-white}
             --btn-hover-border: 1px solid var(--color-background)
 
+        figure
+            width: 100%
+
     .block
         &:last-child.block-call_to_action
             .block-content
@@ -187,6 +190,9 @@
                         width: columns(7)
 
     @include media-breakpoint-down(md)
+        .hero
+            figure
+                width: calc(100% + var(--grid-gutter) * 2)
         .block
             &.block-gallery
                 &.block-class-grid-2
@@ -195,6 +201,13 @@
             &.block-embed
                 iframe
                     max-width: 100%
+            &.block-call_to_action
+                .actions
+                    a
+                        --btn-font-size: var(--body-size)
+            &.block-features
+                .feature + .feature
+                    margin-top: space(5)
 
 .block
     &.block-class-blend-mode-darken
@@ -226,6 +239,9 @@ header#document-header
         --btn-color: var(--color-accent)
         --btn-background: #{$color-white}
         --btn-border: 1px solid #{$color-white}
+        --btn-hover-border: var(--color-background)
+        a
+            font-size: inherit
         &::after
             a
                 display: none

@@ -21,6 +21,7 @@ params:
     blocks:
       gallery:
         grid:
+          mobile: 327
           desktop:  1840
     sections:
       home:
