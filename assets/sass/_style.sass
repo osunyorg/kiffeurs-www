@@ -47,6 +47,11 @@
                     > *
                         @include body-text
 
+        &.block-definitions
+            details
+                summary
+                    @include h3
+
     @include media-breakpoint-up(desktop)
         .hero
             padding-bottom: $spacing-2
@@ -180,7 +185,6 @@
             &.block-definitions
                 details
                     summary
-                        @include h3
                         padding-bottom: $spacing-3
                         padding-top: space(6)
                     .definition-content
