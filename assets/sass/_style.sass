@@ -5,6 +5,8 @@
                 p
                     display: none !important
         .hero-actions
+            a
+                @include button-small
             --btn-color: var(--color-accent)
             --btn-background: #{$color-white}
             --btn-border: 1px solid #{$color-white}
@@ -42,6 +44,14 @@
                         justify-content: space-between
                         height: 100%
                         gap: $spacing-3
+
+            @include media-breakpoint-down(md)
+                .features
+                    .feature
+                        .feature-content
+                            gap: 0
+                        .name
+                            @include h2
 
         &.block-call_to_action
             .call_to_action
@@ -226,6 +236,13 @@
                     @include h4
                     + p
                         margin-top: 0
+
+        @include media-breakpoint-down(md)
+            figure
+                figcaption
+                    font-size: pxToRem(16)
+                    p:first-of-type
+                        font-size: pxToRem(20)
     
     @include media-breakpoint-up(md)
         .top
