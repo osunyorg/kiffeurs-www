@@ -51,7 +51,8 @@
                         .feature-content
                             gap: 0
                         .name
-                            @include h2
+                            font-size: pxToRem(24)
+                            text-transform: uppercase
 
         &.block-call_to_action
             .call_to_action
@@ -216,6 +217,12 @@
             figure
                 width: calc(100% + var(--grid-gutter) * 2)
         .block
+            &.block-chapter,
+            &.block-gallery
+                .top
+                    .block-title
+                        @include h2
+                        text-transform: none
             &.block-gallery
                 &.block-class-grid-2
                     .gallery
